@@ -1,0 +1,138 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-950: #0f1115;
+  --bg-900: #141821;
+  --bg-850: #1a1f2b;
+  --bg-800: #1f2532;
+  --text-100: #ffffff;
+  --text-300: #cfd4dc;
+  --text-500: #9aa4b2;
+  --brand-500: #ffd700;
+  --brand-600: #e6c200;
+  --brand-700: #c9ab00;
+  --shadow-900: rgba(0, 0, 0, 0.45);
+  --glass: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', sans-serif;
+  color: var(--text-100);
+  background: radial-gradient(1200px 800px at 10% -10%, #1b2130, transparent 60%),
+              radial-gradient(900px 600px at 90% -10%, #111827, transparent 60%),
+              linear-gradient(180deg, var(--bg-950), var(--bg-900));
+}
+
+/* Navbar */
+.navbar-glass {
+  background: linear-gradient(180deg, rgba(10, 12, 18, 0.75), rgba(10, 12, 18, 0.35));
+  backdrop-filter: saturate(150%) blur(10px);
+  -webkit-backdrop-filter: saturate(150%) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-gradient {
+  position: absolute;
+  inset: auto 0 -6px 0;
+  height: 6px;
+  background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.4), transparent);
+  pointer-events: none;
+}
+
+.navbar .nav-link {
+  color: var(--text-300) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--text-100) !important;
+}
+
+.btn-brand {
+  background: linear-gradient(135deg, var(--brand-500), var(--brand-600));
+  color: #1a1a1a !important;
+  border: none;
+  box-shadow: 0 10px 24px rgba(255, 215, 0, 0.2);
+}
+
+.btn-brand:hover { background: linear-gradient(135deg, var(--brand-600), var(--brand-700)); }
+
+.btn-outline-brand {
+  color: var(--brand-500);
+  border-color: rgba(255, 215, 0, 0.55);
+}
+
+.btn-outline-brand:hover {
+  color: #1a1a1a;
+  background: var(--brand-500);
+  border-color: var(--brand-500);
+}
+
+/* Cards */
+.card, .modal-content { background: var(--bg-800); color: var(--text-100); border: 1px solid var(--border); }
+.card-glass { background: var(--glass); border: 1px solid var(--border); box-shadow: 0 6px 30px var(--shadow-900); }
+
+.card-hover { transition: transform .25s ease, box-shadow .25s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 14px 40px rgba(0,0,0,0.45); }
+
+.badge-brand { background: var(--brand-500); color: #1a1a1a; }
+
+/* Forms */
+.form-control, .form-select, textarea {
+  background: #0f1320;
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-100);
+}
+.form-control:focus, .form-select:focus, textarea:focus {
+  background: #0f1320;
+  border-color: var(--brand-500);
+  box-shadow: 0 0 0 .25rem rgba(255, 215, 0, 0.15);
+  color: var(--text-100);
+}
+
+/* Hero */
+.hero-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  filter: brightness(.65);
+}
+.hero-content { position: relative; z-index: 1; }
+
+.section-title { position: relative; display: inline-block; }
+.section-title:after {
+  content: '';
+  position: absolute; left: 0; bottom: -8px;
+  width: 60%; height: 3px;
+  background: linear-gradient(90deg, var(--brand-500), transparent);
+}
+
+/* Footer */
+.app-footer { background: linear-gradient(180deg, transparent, rgba(0,0,0,.25)); border-top: 1px solid var(--border); }
+.footer-brand { color: var(--text-100); text-decoration: none; }
+.footer-brand:hover { color: var(--brand-500); }
+
+/* Utilities */
+.text-muted { color: var(--text-500) !important; }
+.accent { color: var(--brand-500); }
+.shadow-gold { box-shadow: 0 10px 30px rgba(255, 215, 0, 0.25); }
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) {
+  .hero-section { min-height: 70vh; }
+}
+
+
